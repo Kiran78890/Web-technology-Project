@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>HabitFlow</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -58,7 +59,6 @@
                 <div id="pcDetails" class="small mt-1"></div>
 
                 <div class="mt-2 d-flex gap-2">
-                  <button id="editProfile" class="btn btn-sm btn-outline-secondary">Edit</button>
                   <button id="logoutTop" class="btn btn-sm btn-danger">Logout</button>
                 </div>
 
@@ -116,7 +116,6 @@
             <div class="p-3 mb-3 card-soft">
               <div class="small text-muted">Overall completion rate</div>
               <div id="overallPerc" class="h3 mt-2">-</div>
-              <div class="mt-2 small text-muted">(percentage of checked boxes across all habits)</div>
             </div>
 
             <div class="p-3 mb-3 card-soft">
@@ -133,9 +132,8 @@
 
           <div class="col-md-8">
             <div class="card-soft p-3 mb-3">
-              <h6>Daily completion (heat view)</h6>
+              <h6>Daily completion</h6>
               <div id="analysisHeat" class="mt-2"></div>
-              <div class="mt-3 small text-muted">Hover a square to see the number of completions on that day.</div>
             </div>
 
             <div class="card-soft p-3">
@@ -181,6 +179,7 @@
       </div>
     </div>
   </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
